@@ -6,6 +6,8 @@ Capability-scoped pairing, a per-grant encrypted projection the owner controls,
 and a small proposal channel for an app to ask (never demand) for a contact to
 be added or relabelled.
 
+**Needs:** JVM 17+ or Android minSdk 26, Kotlin 2.0+ and Android Gradle Plugin 8+. Nostr relays and a signer, both supplied by the app. No money.
+
 It is a *consumer* SDK: it runs inside the app that wants a slice of somebody's
 contacts, once that person has granted it. It targets the JVM 17 bytecode
 level, so it works on Android (minSdk 26 and up) and on a desktop JVM.
